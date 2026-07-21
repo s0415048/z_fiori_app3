@@ -1,0 +1,77 @@
+<mvc:View controllerName="space.zfioriapp3.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m"
+    xmlns:form="sap.ui.layout.form"
+	xmlns:layout="sap.ui.layout"
+	xmlns:microchart="sap.suite.ui.microchart"
+	xmlns:unified="sap.ui.unified"
+	xmlns:semantic="sap.m.semantic"
+	xmlns:footerbar="sap.ushell.ui.footerbar">
+    <!-- skm --> 
+    <Page id="page" title="Hello world">
+     <content>
+    <form:SimpleForm id="simpleform1" layout="ResponsiveGridLayout" editable="true" visible="true">
+    <form:content> 
+    <Label text="Name" textDirection="LTR" design="Bold" />
+   	<Input id="name_tag1" type="Text" value="{/name}" width="250px" placeholder="Enter your name"/>
+   	<Label text="Email" textDirection="LTR" design="Bold" />
+   	<Input id="email_tag1" type="Text" value="{/email}" width="250px" placeholder="Enter your mailid" />
+    <Label text=" "/>
+    <VBox>
+    <Button enabled="true" text="Next" press="onNext" id="button_tag1"> </Button>
+    </VBox>           
+    </form:content>
+    </form:SimpleForm>
+
+    <form:SimpleForm id="simpleform2" layout="ResponsiveGridLayout" editable="false" visible="false">
+    <form:content > 
+    <Label text="Name2" textDirection="LTR" design="Bold" />
+   	<Input id="name_tag2" type="Text" value="{/name2}" width="250px" placeholder="Enter your name" editable="false"/>
+   	<Label text="Email2" textDirection="LTR" design="Bold" />
+   	<Input id="email_tag2" type="Text" value="{/email2}" width="250px" placeholder="Enter your mailid" editable="false"/>
+
+    <Label text="Gender" textDirection="LTR" design="Bold" />
+   	<!-- <Input id="gender_tag" type="Text" value="" width="250px"  /> -->
+    <Select  id="gender_tag2" width="250px">
+    <items>
+        <core:Item key="1" text="Male"/>
+        <core:Item key="2" text="Female"/>
+    </items>
+    </Select>
+
+    <Label text="Department" textDirection="LTR" design="Bold" />
+   	<!-- <Input id="depart_tag" type="Text" value="" width="250px"  /> -->
+    <Select id="depart_tag2" width="250px">
+    <items>
+        <core:Item key="1" text="ABAP"/>
+        <core:Item key="2" text="HR ABAP"/>
+        <core:Item key="3" text="FIORI"/>
+    </items>
+    </Select>
+
+    <Label text="Joining Date" textDirection="LTR" design="Bold" />
+   	<!-- <Input id="join_tag" type="Text" value="" width="250px"  />  -->
+    <DatePicker id="date_tag2" value="" width="250px" />  
+
+    <Label text="Employee active" textDirection="LTR" design="Bold" />
+   	<!-- <Input id="active_tag" type="Text" value="" width="250px"  />  -->
+    <CheckBox id="active_tag2" select="false" />    
+
+   <Label text="Adress" textDirection="LTR" design="Bold" />
+   	<!-- <Input id="adress_tag" type="Text" value="" width="250px"  />  -->
+    <TextArea id="adress_tag2" value=""  rows="5" cols="40" width="250px" />      
+
+
+     <Label text=" "/>
+        <HBox>
+        <Button text="Back" press="onBack"/>
+        <Button text="Submit" press="onSubmit" />
+            </HBox>
+    </form:content>
+    </form:SimpleForm>
+
+     </content>
+    </Page>
+    <!-- end skm -->
+</mvc:View>
